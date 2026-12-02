@@ -4,7 +4,7 @@ import foundersImage from '../assets/images/founders.png'
 function About() {
     return (
         <main>
-            <section className="container py-5">
+            <section className="container py-4 py-lg-5">
                 <h1 className="display-4 fw-bold text-center mb-5">
                     About Kape Mundo
                 </h1>
@@ -31,7 +31,7 @@ function About() {
                 </div>
             </section>
 
-            <section className="container py-5">
+            <section className="container py-4 py-lg-5">
                 <h2 className="text-center fw-bold mb-4">Our Values</h2>
 
                 <div className="row g-4 text-center">
@@ -64,7 +64,7 @@ function About() {
                 </div>
             </section>
 
-            <section className="container py-5">
+            <section className="container py-4 py-lg-5">
                 <div className="row align-items-center g-4">
                     <div className="col-lg-6">
                         <h2 className="fw-bold">Our Founders</h2>

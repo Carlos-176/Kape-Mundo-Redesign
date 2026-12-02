@@ -6,7 +6,7 @@ import serviceImage from '../assets/images/coffee-service.png'
 function Services() {
     return (
         <main>
-            <section className="container py-5">
+            <section className="container py-4 py-lg-5">
                 <h1 className="display-4 fw-bold text-center mb-3">
                     Our Coffee Services
                 </h1>

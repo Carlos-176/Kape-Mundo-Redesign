@@ -4,7 +4,7 @@ import products from '../data/products.js'
 function Products() {
     return (
         <main>
-            <section className="container py-5">
+            <section className="container py-4 py-lg-5">
                 <h1 className="display-4 fw-bold text-center mb-3">
                     Shop Coffee
                 </h1>

@@ -1,5 +1,13 @@
 :root {
-  --bs-dark-rgb: 53, 32, 13;
-  --bs-body-bg: #fff8eb;
-  --bs-body-color: #35200d;
+    --bs-dark-rgb: 53, 32, 13;
+    --bs-body-bg: #fff8eb;
+    --bs-body-color: #35200d;
+    --bs-light-rgb: 252, 228, 178;
+}
+
+.btn-dark {
+    --bs-btn-bg: #35200d;
+    --bs-btn-border-color: #35200d;
+    --bs-btn-hover-bg: #6f4c3e;
+    --bs-btn-hover-border-color: #6f4c3e;
 }

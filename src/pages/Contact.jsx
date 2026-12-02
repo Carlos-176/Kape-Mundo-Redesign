@@ -1,6 +1,6 @@
 function Contact() {
     return (
-        <main className="container py-5">
+        <main className="container py-4 py-lg-5">
             <h1 className="text-center fw-bold mb-5">Contact Us</h1>
 
             <div className="row g-4">
