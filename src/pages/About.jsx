@@ -1,9 +1,74 @@
+import farmImage from '../assets/images/coffee-farm.png'
+import foundersImage from '../assets/images/founders.png'
+
 function About() {
-  return (
-    <main>
-      <h1>About Us</h1>
-    </main>
-  )
+    return (
+        <main>
+            <section className="container py-5">
+                <h1 className="display-4 fw-bold text-center mb-5">
+                    About Kape Mundo
+                </h1>
+
+                <div className="row align-items-center g-4">
+                    <div className="col-lg-6">
+                        <img
+                            src={farmImage}
+                            alt="Coffee farm"
+                            className="img-fluid rounded-4"
+                        />
+                    </div>
+
+                    <div className="col-lg-6">
+                        <h2 className="fw-bold">Our Story</h2>
+                        <p>
+                            Add your company background here.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section className="container py-5">
+                <h2 className="text-center fw-bold mb-4">Our Values</h2>
+
+                <div className="row g-4 text-center">
+                    <div className="col-md-4">
+                        <h4>Local Farmers</h4>
+                        <p>Supporting Filipino coffee growers.</p>
+                    </div>
+
+                    <div className="col-md-4">
+                        <h4>Sustainability</h4>
+                        <p>Promoting responsible coffee farming.</p>
+                    </div>
+
+                    <div className="col-md-4">
+                        <h4>Quality Coffee</h4>
+                        <p>Providing locally grown and roasted coffee.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section className="container py-5">
+                <div className="row align-items-center g-4">
+                    <div className="col-lg-6">
+                        <h2 className="fw-bold">Our Founders</h2>
+                        <h4>Roy Hill and Jon Marshall</h4>
+                        <p>
+                            Add your founders' background here.
+                        </p>
+                    </div>
+
+                    <div className="col-lg-6">
+                        <img
+                            src={foundersImage}
+                            alt="Kape Mundo founders"
+                            className="img-fluid rounded-4"
+                        />
+                    </div>
+                </div>
+            </section>
+        </main>
+    )
 }
 
 export default About
