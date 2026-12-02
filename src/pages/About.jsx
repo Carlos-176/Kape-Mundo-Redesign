@@ -21,7 +21,11 @@ function About() {
                     <div className="col-lg-6">
                         <h2 className="fw-bold">Our Story</h2>
                         <p>
-                            Add your company background here.
+                            Kape Mundo is a coffee brand based in Angeles City,
+                            Pampanga, specializing in 100% Philippine-grown coffee.
+                            The company supports local farmers and promotes
+                            sustainable farming while providing high-quality,
+                            locally roasted coffee.
                         </p>
                     </div>
                 </div>
@@ -32,18 +36,30 @@ function About() {
 
                 <div className="row g-4 text-center">
                     <div className="col-md-4">
-                        <h4>Local Farmers</h4>
-                        <p>Supporting Filipino coffee growers.</p>
+                        <div className="card h-100 border-0 shadow-sm rounded-4">
+                            <div className="card-body p-4">
+                                <h4>Local Farmers</h4>
+                                <p>Supporting Filipino coffee growers.</p>
+                            </div>
+                        </div>
                     </div>
 
                     <div className="col-md-4">
-                        <h4>Sustainability</h4>
-                        <p>Promoting responsible coffee farming.</p>
+                        <div className="card h-100 border-0 shadow-sm rounded-4">
+                            <div className="card-body p-4">
+                                <h4>Sustainability</h4>
+                                <p>Promoting responsible coffee farming.</p>
+                            </div>
+                        </div>
                     </div>
 
                     <div className="col-md-4">
-                        <h4>Quality Coffee</h4>
-                        <p>Providing locally grown and roasted coffee.</p>
+                        <div className="card h-100 border-0 shadow-sm rounded-4">
+                            <div className="card-body p-4">
+                                <h4>Quality Coffee</h4>
+                                <p>Providing locally grown and roasted coffee.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </section>
@@ -54,7 +70,10 @@ function About() {
                         <h2 className="fw-bold">Our Founders</h2>
                         <h4>Roy Hill and Jon Marshall</h4>
                         <p>
-                            Add your founders' background here.
+                            After working in the technology industry, Roy Hill and Jon
+                            Marshall decided to pursue their passion for Philippine coffee.
+                            Their goal is to share the quality of locally grown coffee
+                            while supporting Filipino farmers.
                         </p>
                     </div>
 
