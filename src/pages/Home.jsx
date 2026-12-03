@@ -7,11 +7,11 @@ import foundersImage from '../assets/images/founders.png'
 function Home() {
     return (
         <main>
-            <section className="container py-5">
+            <section className="container py-4 py-lg-5">
                 <div className="row align-items-center g-4">
                     <div className="col-lg-6">
                         <h5>100% Philippine Coffee</h5>
-                        <h1 className="display-4 fw-bold">
+                        <h1 className="display-5 fw-bold">
                             Discover Philippine Coffee
                         </h1>
                         <p className="lead">
@@ -22,7 +22,7 @@ function Home() {
                         </Link> 
                     </div>
 
-                    <div className="col-lg-6">
+                    <div className="col-lg-6 text-center text-lg-start">
                         <img
                             src={heroImage}
                             alt="Cup of Philippine coffee"
@@ -32,7 +32,7 @@ function Home() {
                 </div>
             </section>
 
-            <section className="container py-5">
+            <section className="container py-4 py-lg-5">
                 <div className="row align-items-center g-4">
                     <div className="col-lg-6">
                         <img
@@ -58,7 +58,7 @@ function Home() {
                 </div>
             </section>
 
-            <section className="container py-5">
+            <section className="container py-4 py-lg-5">
                 <div className="row align-items-center g-4">
                     <div className="col-lg-6">
                         <h2 className="display-6 fw-bold">Our Coffee Services</h2>
@@ -81,7 +81,7 @@ function Home() {
                 </div>
             </section>
 
-            <section className="container py-5">
+            <section className="container py-4 py-lg-5">
                 <div className="row align-items-center g-4">
                     <div className="col-lg-6">
                         <img

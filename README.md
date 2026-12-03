@@ -1,16 +1,53 @@
-# React + Vite
+# Kape Mundo Redesign
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## About
+Kape Mundo is a coffee brand based in Angeles City, Pampanga,
+founded by Roy Hill and Jon Marshall. They offer Philippine coffee,
+custom blends, and roasting services.
 
-Currently, two official plugins are available:
+## Original Website
+https://kapemundo.com/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Reason for Redesign
+- Improve the website layout and design.
+- Make navigation easier.
+- Improve mobile responsiveness.
+- Improve product and service presentation.
 
-## React Compiler
+## Technologies Used
+React, JavaScript, Bootstrap, React Bootstrap, Bootswatch,
+React Router, and Vite.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Routes
+- `/` - Home page
+- `/about` - Company background and founders
+- `/services` - Coffee services
+- `/products` - Coffee products and sample prices
+- `/contact` - Contact information and inquiry form
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Install Node.js and Git first.
+
+### Windows
+```powershell
+git clone https://github.com/Carlos-176/Kape-Mundo-Redesign.git
+cd Kape-Mundo-Redesign
+npm.cmd install
+npm.cmd run dev
+```
+
+### Mac
+```bash
+git clone https://github.com/Carlos-176/Kape-Mundo-Redesign.git
+cd Kape-Mundo-Redesign
+npm install
+npm run dev 
+```
+
+Open http://localhost:5173/
+
+## Notes
+Frontend only. Product prices are dummy data.
+The contact form does not send actual messages.
+Tested on Windows only.     
